@@ -51,14 +51,14 @@ The business value that is expected for client is as follows:
 •	Real time alerting of overage issues of data / call between parties resulting in increased customer satisfaction.
 
 Below is the ecosystem behind the solution:
-![Business Network](images/bc_roaming_archi.png)
+![Business Network](https://github.com/IBM/Blockchain_for_TelcoRoaming/blob/master/images/bc_roaming_archi.png)
 
 The business network definition consists of model (.cto) , transaction functions (.js) and access control list (.acl) files packaged into the chaincode archive file (.bna). This can be developed and tested using Hyperledger Playground as part of Hyperledger Development tools and then is exported and deployed to a Hyperledger Fabric Network. A composer rest server is than deployed which generates the rest-apis that are used to interact with the Blockchain network and invoke and query transactions.
 
 
 # Flow
 
-![Application Workflow](images/archi.png)
+![Application Workflow](https://github.com/IBM/Blockchain_for_TelcoRoaming/blob/master/images/archi.png)
 
 * Install Hyperledger Composer development tools
 * Configure and start Hyperledger Fabric network
