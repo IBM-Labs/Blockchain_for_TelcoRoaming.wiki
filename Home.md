@@ -14,7 +14,8 @@ Blockchain
 
 # Introduction
 
-XXXXXXX
+Communications Service Providers (CSP) encounter several issues related to subscribers on roaming CSPs networks. They do not have clear visibility of their subscribers’ activity on the roaming network. Payment reconciliation for roaming customers takes time and requires the intermediation of third party clearing houses with attached costs. Fraud detection and prevention continue to be topics of relevance for most CSPs costing over USD 38 billion annually. 
+Fraudulent subscribers could access the home CSP network while cloning the roaming subscribers identity.  Blockchain brings the CSPs on single Blockchain Hyperledger network which enables direct exchange of information with transactions that are immutable and executed based on consensus model using smart contract rules. This greatly improves the CSP’s visibility of the subscriber, enables quick payment reconciliation and reduces fraudulent transactions. 
  
 # Author
 
