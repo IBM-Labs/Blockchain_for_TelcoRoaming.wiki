@@ -32,7 +32,6 @@ N/A
 # Video
 
 WIP
-#[![](http://img.youtube.com/vi/vCTabgkvfS0/0.jpg)](https://youtu.be/vCTabgkvfS0)]
 
 # Overview
 This Blockchain Hyperledger composer project is to create a Hyperledger fabric with smart contracts that governs the transactions between the CSPs acting as home operator and roaming partners to track the activities of the mobile users on the network.
@@ -60,11 +59,11 @@ The business network definition consists of model (.cto) , transaction functions
 
 ![Application Workflow](https://github.com/IBM/Blockchain_for_TelcoRoaming/blob/master/images/archi.png)
 
-* Install Hyperledger Composer development tools
-* Configure and start Hyperledger Fabric network
-* Generate the Business Network Archive file
-* Deploy the Business Network Archive using Composer Playground
-* (Alternative method) Deploy the Business Network Archive on Hyperledger Composer running locally
+1. Install Hyperledger Composer development tools
+2. Configure and start Hyperledger Fabric network
+3. Generate the Business Network Archive file
+4. Deploy the Business Network Archive using Composer Playground
+5. (Alternative method) Deploy the Business Network Archive on Hyperledger Composer running locally
 
 
 ## Included components
