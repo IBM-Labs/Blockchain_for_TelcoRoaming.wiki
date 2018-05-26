@@ -51,15 +51,21 @@ The business value that is expected for client is as follows:
 •	Real time alerting of overage issues of data / call between parties resulting in increased customer satisfaction.
 
 Below is the ecosystem behind the solution:
-
+![Business Network](images/bc_roaming_archi.png)
 
 The business network definition consists of model (.cto) , transaction functions (.js) and access control list (.acl) files packaged into the chaincode archive file (.bna). This can be developed and tested using Hyperledger Playground as part of Hyperledger Development tools and then is exported and deployed to a Hyperledger Fabric Network. A composer rest server is than deployed which generates the rest-apis that are used to interact with the Blockchain network and invoke and query transactions.
 
 
 # Flow
 
-![](https://github.com/IBM/blockchain-application-using-fabric-java-sdk/blob/master/images/architecture.png)
-The flow below describes the steps to follow when creating the block chain components of the solution.  Please note that a separate UI and additional backend components are needed which are not highlighted below.
+![Application Workflow](images/archi.png)
+
+* Install Hyperledger Composer development tools
+* Configure and start Hyperledger Fabric network
+* Generate the Business Network Archive file
+* Deploy the Business Network Archive using Composer Playground
+* (Alternative method) Deploy the Business Network Archive on Hyperledger Composer running locally
+
 
 ## Included components
 
@@ -71,6 +77,9 @@ The flow below describes the steps to follow when creating the block chain compo
 
 * [Blockchain](https://en.wikipedia.org/wiki/Blockchain): A blockchain is a digitized, decentralized, public ledger of all transactions in a network.
 
+* Containers
+
+* Cloud
 
 # Blog
 
