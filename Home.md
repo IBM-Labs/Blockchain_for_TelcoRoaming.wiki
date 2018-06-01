@@ -20,11 +20,11 @@ Fraudulent subscribers could access the home CSP network while cloning the roami
 # Author
 
 By [Amandeep Singh](https://www.linkedin.com/in/amandeep-singh-a095ba36/)
-   [Janki Vora]
-   [Luca Marchi]
-   [Mathews Thomas]
-   [Sharath Prasad]
-   [Utpal Mangla]
+   [Janki Vora]()
+   [Luca Marchi]()
+   [Mathews Thomas]()
+   [Sharath Prasad]()
+   [Utpal Mangla]()
 
 # Code
 
