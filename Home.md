@@ -6,7 +6,7 @@ Blockchain for Telco Roaming
 
 # Short Description
 
-XXXXXXXXX
+Hyperledger Blockchain to manage Roaming, Fraud and Overage among subscribers between Telecom Service Providers
 
 # Offering Type
 
