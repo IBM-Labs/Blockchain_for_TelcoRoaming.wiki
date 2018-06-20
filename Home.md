@@ -6,7 +6,8 @@ Blockchain for Telco Roaming
 
 # Short Description
 
-Hyperledger Blockchain to manage Roaming, Fraud and Overage among subscribers between Telecom Service Providers
+Communications Service Providers (CSP) encounter several issues related to subscribers on roaming CSPs networks. They do not have clear visibility of their subscribers’ activity on the roaming network. Payment reconciliation for roaming customers takes time and requires the intermediation of third party clearing houses with attached costs. Fraud detection and prevention continue to be topics of relevance for most CSPs costing over USD 38 billion annually. 
+Fraudulent subscribers could access the home CSP network while cloning the roaming subscribers identity.  Blockchain brings the CSPs on single Blockchain Hyperledger network which enables direct exchange of information with transactions that are immutable and executed based on consensus model using smart contract rules. This greatly improves the CSP’s visibility of the subscriber, enables quick payment reconciliation and reduces fraudulent transactions. 
 
 # Offering Type
 
@@ -64,6 +65,9 @@ The business network definition consists of model (.cto) , transaction functions
 # Flow
 
 ![Application Workflow](https://github.com/IBM/Blockchain_for_TelcoRoaming/blob/master/images/archi.png)
+The flow below describes the steps to follow when creating the block chain components of the solution.  Please note that a separate UI and additional backend components are needed which are not highlighted below.
+
+Link to diagram --> https://ibm.ent.box.com/file/295616173483
 
 1. Install Hyperledger Composer development tools
 2. Configure and start Hyperledger Fabric network
@@ -88,9 +92,16 @@ The business network definition consists of model (.cto) , transaction functions
 
 # Blog
 
-Title - xxxxxxx
+Blockchain in Telecommunications
 
-xxxxxxxxx
+Blockchain is being used by telecommunications companies to address a variety of areas including managing the supply chain, improve the ad sales process and provide specific services such as identity management built on top of blockchain.  An area that we are working with several customers is to manage a customer who roams across different networks.  This problem is applicable to blockchain given the challenges it poses: There are multiple parties involved in roaming so transparency and veracity of the data is difficult, fraud is much more difficult to detect given the different networks involved, settlement of bills between the parties takes longer and bill shock is more prevalent as customer often do not realize they are roaming in another providers network
+IBM is currently working with several customers to help them better address the challenges around roaming. Blockchain provides several benefits 
+• Consensus – All the CSP’s agree that a roaming call is valid
+• Provenance – Primary CSP and relevant participants knows where the subscribers is and how subscriber is moving
+• Immutability – No participant can tamper with a transaction once it’s agreed. If a transaction was in error then a new transaction must be used to reverse the error, with both visible
+• Finality – There is one place for all participants to determine the where a subscriber is 
+The following links provide some details on how IBM is using Blockchain for Roaming and with different industries: https://www-935.ibm.com/services/us/gbs/thoughtleadership/blockchaintelco/, https://www.ibm.com/blockchain/industries/
+
 
 # Links
 * [New to Blockchain](https://www.ibm.com/blockchain/what-is-blockchain.html)
