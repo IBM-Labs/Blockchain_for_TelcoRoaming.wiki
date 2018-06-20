@@ -34,11 +34,11 @@ By [Amandeep Singh](https://www.linkedin.com/in/amandeep-singh-a095ba36/)
 
 # Demo
 
-N/A
+https://youtu.be/k4lFeVWIuIA
 
 # Video
 
-WIP
+https://youtu.be/enGDBnOFV60
 
 # Overview
 This Blockchain Hyperledger composer project is to create a Hyperledger fabric with smart contracts that governs the transactions between the CSPs acting as home operator and roaming partners to track the activities of the mobile users on the network.
