@@ -25,7 +25,7 @@ By [Amandeep Singh](https://www.linkedin.com/in/amandeep-singh-a095ba36/)
 
    [Luca Marchi]()
 
-   [Mathews Thomas]()
+   [Mathews Thomas](https://developer.ibm.com/author/matthom/)
 
    [Mike Alexander](https://www.linkedin.com/in/mikealexander3/)
 
